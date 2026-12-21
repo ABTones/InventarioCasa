@@ -59,7 +59,7 @@ export const UNIDADES: { value: UnidadMedida; label: string }[] = [
 
 export const CASA_PIN = process.env.NEXT_PUBLIC_CASA_PIN || '5591';
 
-export const MIEMBROS_SUGERIDOS = ['José', 'Mamá', 'Papá', 'Pareja'];
+export const MIEMBROS_SUGERIDOS = ['José', 'Rosa', 'Mickal', 'Noemí monstruo come galletas'];
 
 export const STORAGE_KEYS = {
   PRODUCTOS: 'inventariocasa_productos_v1',
